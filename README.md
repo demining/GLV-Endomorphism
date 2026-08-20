@@ -46,12 +46,31 @@
 </div>
 
 
-<pre class="wp-block-code"><code><a href="https://www.youtube.com/watch?v=N_1f9m_KeM0" target="_blank" rel="noreferrer noopener"><strong>https://www.youtube.com/watch?v=N_1f9m_KeM0</strong></a></code></pre>
+
+<p></p>
 
 
 
 <hr class="wp-block-separator has-alpha-channel-opacity">
 
+
+* Tutorial: https://youtu.be/N_1f9m_KeM0
+* Tutorial: https://cryptodeeptech.ru/glv-endomorphism
+* Tutorial: https://dzen.ru/video/watch/6a84e4470103724a810dc06a
+* Google Colab: https://bitcolab.ru/glv-endomorphism
+
+
+</ul>
+
+
+</blockquote>
+
+
+
+<p></p>
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity">
 
 
 <h2 class="wp-block-heading">Theoretical foundations</h2>
