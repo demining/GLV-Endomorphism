@@ -155,7 +155,21 @@
 
 
 
-<hr class="wp-block-separator has-alpha-channel-opacity">
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:image -->
+<figure class="wp-block-image"><img src="images/image9.png" alt="" title=""/></figure>
+<!-- /wp:image -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
 
 
 
